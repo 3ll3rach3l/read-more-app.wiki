@@ -20,8 +20,8 @@ Users cannot use the site without logging in. It's top secret action for now
 6. Want To Read
 * 3 X 2 img icons of books on deck with "view all books" nav link to /mybooks/to-read
 
-#Search Bar
-##(09/04/2020 - 2 days)
+# Search Bar
+## (09/04/2020 - 2 days)
 1. Users can search for books by author or title and add to lists of "currently reading," "Want to Read," or "Read"
 
 
