@@ -2,10 +2,14 @@
 https://read-more-app.herokuapp.com/
 
 # New Account Creation, Login, Demo Login 
-## (08/30/2020 - 2 days)
+## (08/31/2020 - 2 days)
 Users can create a new account with the ability to sign up, sign in, and/or sign out on each page.
 There is an available demo to explore full functionality of the site.
 Users cannot use the site without logging in. It's top secret action for now
+
+# Books
+## (09/01/2020 - 2 days)
+1. Users can access a database of books to search for what they want to add to their "bookshelves" or lists of "currently reading," "want to read," and/or "read"
 
 # Home Page
 ## (09/01/2020 - 3 days)
