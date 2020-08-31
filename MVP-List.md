@@ -13,19 +13,19 @@ Users cannot use the site without logging in. It's top secret action for now
 
 # Home Page
 ## (09/01/2020 - 3 days)
-1. nav bar: Home MyBooks search bar Log Out
+1. nav bar: Home | MyBooks | Log Out
 2. Banner with countdown timer component
 3. Archives list on right margin
 4. Book tracker component
 * status bar with "you have read X of X books" with edit button to change no. of books
-* img icons of books read with "view read" button to navigate to /mybooks/read
+* img icons of books read with "view read" button to navigate to /mybooks/finished
 5. Currently Reading
 * larger img icon of current book reading
 6. Want To Read
 * 3 X 2 img icons of books on deck with "view all books" nav link to /mybooks/to-read
 
-# Search Bar
-## (09/04/2020 - 2 days)
+# Search Bar - stretch goal
+
 1. Users can search for books by author or title and add to lists of "currently reading," "Want to Read," or "Read"
 2. Users can edit their lists by moving a book from one list to another
 3. Users can remove books from their lists
