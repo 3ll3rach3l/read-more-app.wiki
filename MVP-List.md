@@ -23,5 +23,6 @@ Users cannot use the site without logging in. It's top secret action for now
 # Search Bar
 ## (09/04/2020 - 2 days)
 1. Users can search for books by author or title and add to lists of "currently reading," "Want to Read," or "Read"
-
+2. Users can edit their lists by moving a book from one list to another
+3. Users can remove books from their lists
 
