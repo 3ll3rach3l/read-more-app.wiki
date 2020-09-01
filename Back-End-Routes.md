@@ -22,11 +22,11 @@
   * shows all books
 * GET api/books/:id
   * Returns a book by specific id
+* DELETE api/books
+  * removes book from bookshelf 
 
 ## bookshelf
 * GET api/bookshelf
   * shows all books on main/"all" book shelf
 * PUT api/bookshelf/:id
   * adds a book to specific bookshelf
-* DELETE api/bookshelf/bookid
-  * removes book from bookshelf 
