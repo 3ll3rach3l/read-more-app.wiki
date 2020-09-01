@@ -1,1 +1,1 @@
-![](https://drawsql.app/projectkil/diagrams/readmore/embed)
+![](https://github.com/3ll3rach3l/read-more-app/blob/master/drawSQL-export-2020-09-01_08_06.png)
